@@ -1,159 +1,149 @@
 {
- "photos": [
+ "projects": [
   {
-   "full": "photos/Sport/dsc_9844.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9844.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9802.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9802.jpg",
-   "w": 666,
-   "h": 1000,
-   "category": "Sport",
-   "hero": true
-  },
-  {
-   "full": "photos/Sport/dsc_9742.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9742.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9736.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9736.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9628.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9628.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9620.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9620.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9522.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9522.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9448.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9448.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9435.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9435.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9334.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9334.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9303.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9303.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9289.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9289.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9271.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9271.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9116.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9116.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9076.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9076.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_9031.jpg",
-   "thumb": "photos/Sport/thumb/dsc_9031.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_8933.jpg",
-   "thumb": "photos/Sport/thumb/dsc_8933.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_8890.jpg",
-   "thumb": "photos/Sport/thumb/dsc_8890.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_8876.jpg",
-   "thumb": "photos/Sport/thumb/dsc_8876.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_8830.jpg",
-   "thumb": "photos/Sport/thumb/dsc_8830.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_8765.jpg",
-   "thumb": "photos/Sport/thumb/dsc_8765.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
-  },
-  {
-   "full": "photos/Sport/dsc_8732.jpg",
-   "thumb": "photos/Sport/thumb/dsc_8732.jpg",
-   "w": 1000,
-   "h": 666,
-   "category": "Sport"
+   "id": "tischtennis",
+   "title": {
+    "de": "Tischtennis · Bad Driburg",
+    "en": "Table tennis · Bad Driburg",
+    "ru": "Настольный теннис · Бад-Дрибург",
+    "uk": "Настільний теніс · Бад-Дрібург"
+   },
+   "photos": [
+    {
+     "full": "photos/tischtennis/03_dsc_0080.jpg",
+     "thumb": "photos/tischtennis/thumb/03_dsc_0080.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/14_dsc_0177.jpg",
+     "thumb": "photos/tischtennis/thumb/14_dsc_0177.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/06_dsc_0125.jpg",
+     "thumb": "photos/tischtennis/thumb/06_dsc_0125.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/09_dsc_8632.jpg",
+     "thumb": "photos/tischtennis/thumb/09_dsc_8632.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/04_dsc_0104.jpg",
+     "thumb": "photos/tischtennis/thumb/04_dsc_0104.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/12_dsc_8704.jpg",
+     "thumb": "photos/tischtennis/thumb/12_dsc_8704.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/17_dsc_0064.jpg",
+     "thumb": "photos/tischtennis/thumb/17_dsc_0064.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/08_dsc_8614.jpg",
+     "thumb": "photos/tischtennis/thumb/08_dsc_8614.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/19_dsc_0109.jpg",
+     "thumb": "photos/tischtennis/thumb/19_dsc_0109.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/11_dsc_8702.jpg",
+     "thumb": "photos/tischtennis/thumb/11_dsc_8702.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/07_dsc_0254.jpg",
+     "thumb": "photos/tischtennis/thumb/07_dsc_0254.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/16_dsc_0039.jpg",
+     "thumb": "photos/tischtennis/thumb/16_dsc_0039.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/10_dsc_8670.jpg",
+     "thumb": "photos/tischtennis/thumb/10_dsc_8670.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/02_dsc_0049.jpg",
+     "thumb": "photos/tischtennis/thumb/02_dsc_0049.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/18_dsc_0089.jpg",
+     "thumb": "photos/tischtennis/thumb/18_dsc_0089.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/tischtennis/01_dsc_0029.jpg",
+     "thumb": "photos/tischtennis/thumb/01_dsc_0029.jpg",
+     "w": 1000,
+     "h": 665,
+     "hidden": true
+    },
+    {
+     "full": "photos/tischtennis/05_dsc_0110.jpg",
+     "thumb": "photos/tischtennis/thumb/05_dsc_0110.jpg",
+     "w": 1000,
+     "h": 665,
+     "hidden": true
+    },
+    {
+     "full": "photos/tischtennis/13_dsc_8769.jpg",
+     "thumb": "photos/tischtennis/thumb/13_dsc_8769.jpg",
+     "w": 1000,
+     "h": 665,
+     "hidden": true
+    },
+    {
+     "full": "photos/tischtennis/15_dsc_0025.jpg",
+     "thumb": "photos/tischtennis/thumb/15_dsc_0025.jpg",
+     "w": 1000,
+     "h": 665,
+     "hidden": true
+    },
+    {
+     "full": "photos/tischtennis/20_dsc_0111.jpg",
+     "thumb": "photos/tischtennis/thumb/20_dsc_0111.jpg",
+     "w": 1000,
+     "h": 665,
+     "hidden": true
+    },
+    {
+     "full": "photos/tischtennis/21_dsc_0249.jpg",
+     "thumb": "photos/tischtennis/thumb/21_dsc_0249.jpg",
+     "w": 1000,
+     "h": 665,
+     "hidden": true
+    }
+   ],
+   "cover": "photos/tischtennis/03_dsc_0080.jpg",
+   "date": "12/2025"
   }
  ]
 }

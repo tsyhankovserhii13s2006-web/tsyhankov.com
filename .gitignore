@@ -3,3 +3,12 @@ _превью сайта.png
 *.bat
 *.py
 __pycache__/
+admin.html
+editor_server.py
+photos.json.bak
+logo/preview.html
+logo/*.png
+_*.png
+Новые видео/
+_drive_tennis/
+logo/

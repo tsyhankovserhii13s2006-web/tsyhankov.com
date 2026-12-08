@@ -1,48 +1,31 @@
-// Gallery: reads photos.json (made by add_photos.py) and wraps every photo in a white mat.
+// Home page: one large framed photo per project (its cover), one after another.
+// Click the photo → full screen. Small arrow under it → the whole project (project.html?id=…).
+// Order, covers, titles and hidden photos come from photos.json — edit with «Редактор сайта.bat».
 (async () => {
-  document.getElementById('y').textContent = new Date().getFullYear();
   const data = await (await fetch('photos.json', {cache: 'no-cache'})).json();
-  const photos = data.photos;
-  const hero = photos.find(p => p.hero) || photos[0];
-  if (hero) document.getElementById('hero').src = hero.full;
+  const projects = (data.projects || []).filter(p => !p.hidden && p.photos.some(f => !f.hidden));
+  const box = document.getElementById('portfolio');
+  const title = p => (p.title && (p.title[LANG] || p.title.de)) || p.id;
 
-  const cats = ['Alle', ...new Set(photos.map(p => p.category))];
-  const filters = document.getElementById('filters');
-  const grid = document.getElementById('grid');
-  let shown = photos;
-
-  cats.forEach((c, i) => {
-    const b = document.createElement('button');
-    b.textContent = c; if (!i) b.className = 'on';
-    b.onclick = () => { filters.querySelectorAll('button').forEach(x => x.className = ''); b.className = 'on'; render(c); };
-    filters.appendChild(b);
-  });
-  if (cats.length < 3) filters.style.display = 'none';
-
-  function render(c) {
-    shown = c === 'Alle' ? photos : photos.filter(p => p.category === c);
-    grid.innerHTML = '';
-    shown.forEach((p, i) => {
-      const f = document.createElement('figure');
-      f.className = 'mat'; f.style.animationDelay = (i % 12) * 60 + 'ms';
-      f.innerHTML = `<img loading="lazy" src="${p.thumb}" width="${p.w}" height="${p.h}" alt="${p.alt || 'Foto von Serhii Tsyhankov'}">`;
-      f.onclick = () => open(i);
-      grid.appendChild(f);
+  function render() {
+    box.innerHTML = '';
+    projects.forEach((p, n) => {
+      const photos = p.photos.filter(f => !f.hidden);
+      const cover = photos.find(f => f.full === p.cover) || photos[0];
+      const art = document.createElement('article');
+      art.className = 'proj';
+      art.innerHTML = `
+        <figure class="frame ${cover.w > cover.h ? 'land' : 'port'}"><img loading="${n ? 'lazy' : 'eager'}" src="${cover.full}" alt="${title(p)}"></figure>
+        <div class="cap">
+          <span class="no">${String(n + 1).padStart(2, '0')}</span>
+          <h2>${title(p)}</h2>
+          <span class="meta">${p.date ? p.date + ' · ' : ''}${photos.length} ${t('photos_word')}</span>
+        </div>
+        <a class="more" href="project.html?id=${encodeURIComponent(p.id)}"><span>${t('view_project')}</span><b class="ico"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></b></a>`;
+      art.querySelector('figure').onclick = () => Viewer.open([cover], 0);
+      box.appendChild(art);
     });
   }
-  render('Alle');
-
-  const lb = document.getElementById('lb'), img = document.getElementById('lbimg');
-  let cur = 0;
-  function open(i) { cur = (i + shown.length) % shown.length; img.src = shown[cur].full; lb.hidden = false; }
-  lb.querySelector('.x').onclick = () => lb.hidden = true;
-  lb.querySelector('.prev').onclick = e => { e.stopPropagation(); open(cur - 1); };
-  lb.querySelector('.next').onclick = e => { e.stopPropagation(); open(cur + 1); };
-  lb.onclick = e => { if (e.target === lb) lb.hidden = true; };
-  addEventListener('keydown', e => {
-    if (lb.hidden) return;
-    if (e.key === 'Escape') lb.hidden = true;
-    if (e.key === 'ArrowLeft') open(cur - 1);
-    if (e.key === 'ArrowRight') open(cur + 1);
-  });
+  render();
+  document.addEventListener('langchange', render);
 })();

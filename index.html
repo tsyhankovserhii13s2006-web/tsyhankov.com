@@ -4,59 +4,66 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Serhii Tsyhankov — Fotograf · Paderborn</title>
-<meta name="description" content="Serhii Tsyhankov – Fotograf aus Paderborn. Sport, Veranstaltungen und Menschen in Westfalen und ganz Deutschland.">
+<meta name="description" content="Serhii Tsyhankov – Sport- und Eventfotograf aus Paderborn.">
 <meta property="og:title" content="Serhii Tsyhankov — Fotograf">
-<meta property="og:description" content="Fotograf aus Paderborn – Sport, Veranstaltungen, Menschen.">
+<meta property="og:description" content="Fotograf aus Paderborn – Sport, Events, Menschen.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tsyhankov.com/">
 <link rel="canonical" href="https://tsyhankov.com/">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Serhii Tsyhankov","jobTitle":"Fotograf","address":{"@type":"PostalAddress","addressLocality":"Paderborn","addressCountry":"DE"}}
+{"@context":"https://schema.org","@type":"Person","name":"Serhii Tsyhankov","jobTitle":"Fotograf","address":{"@type":"PostalAddress","addressLocality":"Salzkotten","addressCountry":"DE"}}
 </script>
 </head>
 <body>
-<header class="top">
-  <a href="#" class="mono">S<i>T</i></a>
-  <nav><a href="#portfolio">Portfolio</a><a href="#about">Über mich</a><a href="#kontakt">Kontakt</a></nav>
-</header>
+<header class="top"><div class="bar">
+  <nav class="main">
+    <a href="#portfolio" data-i18n="nav_portfolio">Portfolio</a>
+    <a href="#about" data-i18n="nav_about">Über mich</a>
+    <a href="technik.html" data-i18n="nav_gear">Technik</a>
+    <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+  </nav>
+  <a href="index.html" class="brand">TSYHANKOV</a>
+  <div class="langs"></div>
+</div></header>
 
 <section class="intro">
-  <h1>Serhii Tsyhankov</h1>
-  <div class="rule"><span>◆</span></div>
-  <p class="role">Fotograf · Paderborn</p>
+  <p class="eyebrow" data-i18n="role">Fotograf · Paderborn</p>
+  <h1 data-name>Serhii Tsyhankov</h1>
+  <p class="lead" data-i18n="tagline"></p>
+  <a class="ico cue" href="#portfolio" aria-label="Portfolio"><svg viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></svg></a>
 </section>
 
-<section class="hero"><figure class="mat"><img id="hero" alt="Serhii Tsyhankov – Fotografie"></figure></section>
+<section id="portfolio" class="projects" aria-label="Portfolio"></section>
 
-<section id="portfolio">
-  <h2>Portfolio</h2>
-  <div class="filters" id="filters"></div>
-  <div class="grid" id="grid"></div>
+<section id="backstage" class="bs" hidden>
+  <div class="head"><h2 data-i18n="backstage_title">Backstage</h2>
+    <div class="bs-nav"><button class="ico prev" aria-label="prev"><svg viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button><button class="ico next" aria-label="next"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div></div>
+  <div class="bs-track" id="bstrack"></div>
 </section>
 
-<section id="about" class="about">
-  <h2>Über mich</h2>
-  <p>Ich bin Serhii Tsyhankov, Fotograf aus Paderborn. Seit rund fünf Jahren fotografiere ich Veranstaltungen, Konferenzen, Camps und Sport – mit dem Blick für den entscheidenden Moment und für die Menschen dahinter.</p>
-  <p>Ich arbeite ruhig, unauffällig und ohne Blitz, wo es die Atmosphäre verlangt. Eine Auswahl bearbeiteter Bilder erhalten Sie schnell – oft noch am selben Tag.</p>
+<section id="about" class="block">
+  <div class="head"><h2 data-i18n="about_title">Über mich</h2></div>
+  <div class="split">
+    <p data-i18n="about"></p>
+    <div id="kontakt">
+      <p class="eyebrow" data-i18n="contact_lead"></p><br>
+      <a class="mail" href="mailto:foto@tsyhankov.com">foto@tsyhankov.com</a>
+      <p class="place" data-i18n="place"></p>
+    </div>
+  </div>
 </section>
 
-<section id="kontakt" class="contact">
-  <h2>Kontakt</h2>
-  <p>Für Anfragen, Termine und Kooperationen:</p>
-  <a class="mail" href="mailto:foto@tsyhankov.com">foto@tsyhankov.com</a>
-  <p class="place">Paderborn · Nordrhein-Westfalen · deutschlandweit</p>
-</section>
+<footer>
+  <a href="index.html" class="brand light">TSYHANKOV</a>
+  <div class="links"><span>© <span id="y"></span></span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+</footer>
 
-<footer>© <span id="y"></span> Serhii Tsyhankov · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
-
-<div class="lb" id="lb" hidden>
-  <button class="x" aria-label="Schließen">×</button>
-  <button class="nav prev" aria-label="Zurück">‹</button>
-  <figure class="mat big"><img id="lbimg" alt=""></figure>
-  <button class="nav next" aria-label="Weiter">›</button>
-</div>
+<script src="i18n.js"></script>
+<script src="fx.js"></script>
+<script src="viewer.js"></script>
 <script src="gallery.js"></script>
+<script src="backstage.js"></script>
 </body>
 </html>
