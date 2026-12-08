@@ -1,5 +1,5 @@
 /* Minimal "maison" style: white space, big photos, thin type, bottle green accent */
-:root{--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2;
+:root{color-scheme:only light;--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2;
   --sans:'Segoe UI','Helvetica Neue',Arial,sans-serif;--serif:'Cormorant Garamond',Georgia,serif;--sc:'Cormorant SC',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
