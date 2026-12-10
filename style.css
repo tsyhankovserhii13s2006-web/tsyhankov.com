@@ -181,3 +181,11 @@ body.scrolled .top{box-shadow:0 6px 24px -18px rgba(22,36,29,.5)}
 .bs-card .snd svg{width:18px;height:18px}
 .bs-card.on .snd{background:var(--green)}
 @media(max-width:600px){.bs-card{flex-basis:72vw}}
+
+/* Phones in dark mode (Samsung Internet etc.) force-darken pages and photos unless the site
+   declares its own dark styles. Declare them, with the same light palette, so photos keep original colour. */
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:only light;--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2}
+  html,body{background:#f3ede2;color:#16241d}
+  img,video{filter:none}
+}
