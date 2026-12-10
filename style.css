@@ -1,5 +1,5 @@
 /* Minimal "maison" style: white space, big photos, thin type, bottle green accent */
-:root{color-scheme:only light;--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2;
+:root{color-scheme:light dark;--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2;
   --sans:'Segoe UI','Helvetica Neue',Arial,sans-serif;--serif:'Cormorant Garamond',Georgia,serif;--sc:'Cormorant SC',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -185,7 +185,7 @@ body.scrolled .top{box-shadow:0 6px 24px -18px rgba(22,36,29,.5)}
 /* Phones in dark mode (Samsung Internet etc.) force-darken pages and photos unless the site
    declares its own dark styles. Declare them, with the same light palette, so photos keep original colour. */
 @media (prefers-color-scheme:dark){
-  :root{color-scheme:only light;--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2}
+  :root{color-scheme:light dark;--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2}
   html,body{background:#f3ede2;color:#16241d}
   img,video{filter:none}
 }
