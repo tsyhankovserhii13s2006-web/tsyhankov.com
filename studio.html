@@ -121,6 +121,13 @@ nav.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1
     <button class="btn" id="s-save">Сохранить и проверить</button>
     <div class="msg" id="s-msg"></div>
   </div>
+  <div class="card">
+    <p class="help"><b>Перенести ключ на телефон без копирования:</b> на ноутбуке нажми «Показать QR», на телефоне — «Сканировать QR».</p>
+    <div class="row"><button class="btn sec" id="s-qr">Показать QR</button><button class="btn" id="s-scan">Сканировать QR</button></div>
+    <div id="s-qrbox" hidden style="margin-top:14px;text-align:center"></div>
+    <video id="s-cam" playsinline muted hidden style="width:100%;margin-top:14px;border-radius:12px"></video>
+    <div class="msg" id="s-qmsg"></div>
+  </div>
   <div class="card help">
     <p><b>Один раз:</b> создай ключ, чтобы телефон мог загружать на сайт.</p>
     <ol>
@@ -144,7 +151,8 @@ nav.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1
   <button data-t="set"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Настройка</button>
 </nav>
 
-<script src="studio.js?v=3"></script>
+<script src="qr.js"></script>
+<script src="studio.js?v=4"></script>
 <script src="sw-reg.js"></script>
 </body>
 </html>

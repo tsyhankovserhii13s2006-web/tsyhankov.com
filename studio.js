@@ -92,6 +92,35 @@ $('s-save').onclick = async () => {
   catch (e) { msg('s-msg', e.status === 401 ? `GitHub не принял ключ: ${keyInfo(TOKEN)}.\nВозможно, скопировался не целиком.` : 'Ошибка: ' + e.message, 'bad'); }
 };
 
+// ---------- move the key to the phone with a QR code ----------
+let qrTimer;
+$('s-qr').onclick = () => {
+  if (!TOKEN) return msg('s-qmsg', 'На этом устройстве ещё нет рабочего ключа', 'bad');
+  const box = $('s-qrbox'); box.innerHTML = ''; const c = QR.canvas(TOKEN, 7); c.style.maxWidth = '100%'; c.style.borderRadius = '10px'; box.appendChild(c); box.hidden = false;
+  msg('s-qmsg', 'Отсканируй на телефоне. QR исчезнет через 2 минуты.');
+  clearTimeout(qrTimer); qrTimer = setTimeout(() => { box.hidden = true; box.innerHTML = ''; msg('s-qmsg', ''); }, 120000);
+};
+$('s-scan').onclick = async () => {
+  const fallback = 'Этот браузер не умеет сканировать. Открой обычную камеру телефона, наведи на QR, нажми на появившийся текст → «Копировать» и вставь в поле выше.';
+  if (!('BarcodeDetector' in window)) return msg('s-qmsg', fallback, 'bad');
+  let stream;
+  try {
+    const det = new BarcodeDetector({formats: ['qr_code']});
+    stream = await navigator.mediaDevices.getUserMedia({video: {facingMode: 'environment'}});
+    const v = $('s-cam'); v.srcObject = stream; v.hidden = false; await v.play();
+    msg('s-qmsg', 'Наведи камеру на QR на экране ноутбука…');
+    const t0 = Date.now();
+    while (Date.now() - t0 < 60000) {
+      const codes = await det.detect(v).catch(() => []);
+      const hit = codes.map(c => c.rawValue).find(x => /github_pat_|gh[pousr]_/.test(x || ''));
+      if (hit) { $('s-token').value = hit; msg('s-qmsg', '✓ Ключ считан', 'ok'); $('s-save').click(); break; }
+      await new Promise(r => setTimeout(r, 250));
+    }
+  } catch (e) { msg('s-qmsg', 'Камера недоступна: ' + e.message + '\n' + fallback, 'bad'); }
+  if (stream) stream.getTracks().forEach(t => t.stop());
+  $('s-cam').hidden = true;
+};
+
 // ---------- portfolio ----------
 let DATA = null;
 async function loadProjects() {
