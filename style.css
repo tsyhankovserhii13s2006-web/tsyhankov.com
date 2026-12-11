@@ -258,3 +258,10 @@ img,video{filter:none}
 [data-theme=dark] .me{box-shadow:0 1px 2px rgba(0,0,0,.3),0 12px 26px -14px rgba(0,0,0,.75)}
 [data-theme=dark] .me span{background:#e4dac6;color:#b3a78f}
 @media(max-width:520px){.abouttext{font-size:19px}.me{margin-right:16px}}
+
+/* contact icons */
+.mail{word-break:break-all;font-size:clamp(19px,2.2vw,26px)}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 6px}
+.socials a{display:inline-flex;align-items:center;gap:9px;padding:9px 15px 9px 11px;border:1px solid var(--line);border-radius:999px;font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:var(--ink);transition:border-color .2s,background .2s}
+.socials a:hover{border-color:var(--gold);background:rgba(196,164,106,.08)}
+.socials svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
