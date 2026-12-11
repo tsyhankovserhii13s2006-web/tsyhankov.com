@@ -146,5 +146,10 @@
    "date": "12/2025"
   }
  ],
- "now": []
+ "now": [],
+ "about_photo": {
+  "src": "photos/about/me_9283u.jpg",
+  "w": 931,
+  "h": 1400
+ }
 }
