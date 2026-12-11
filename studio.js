@@ -89,7 +89,7 @@ $('s-save').onclick = async () => {
   TOKEN = m[1]; $('s-token').value = TOKEN; localStorage.setItem('gh_token', TOKEN);
   msg('s-msg', 'Проверяю…');
   try { const r = await api(''); msg('s-msg', r.permissions && r.permissions.push ? '✓ Ключ работает, можно загружать' : 'Ключ видит сайт, но без права записи — включи Contents: Read and write', r.permissions && r.permissions.push ? 'ok' : 'bad'); }
-  catch (e) { msg('s-msg', 'Ключ не подошёл: ' + e.message, 'bad'); }
+  catch (e) { msg('s-msg', e.status === 401 ? `GitHub не принял ключ: ${keyInfo(TOKEN)}.\nВозможно, скопировался не целиком.` : 'Ошибка: ' + e.message, 'bad'); }
 };
 
 // ---------- portfolio ----------
@@ -290,5 +290,13 @@ $('g-go').onclick = async () => {
   $('g-go').disabled = false;
 };
 
-// start
-if (!TOKEN) showTab('set'); else loadProjects();
+// start: check the saved key first; a bad key → settings with a clear hint
+const keyInfo = k => k ? `${k.slice(0, 15)}… (${k.length} символов${k.startsWith('github_pat_') && k.length !== 93 ? ' — должно быть 93' : ''})` : 'нет';
+(async () => {
+  if (!TOKEN) return showTab('set');
+  try { await api(''); loadProjects(); }
+  catch (e) {
+    showTab('set');
+    msg('s-msg', e.status === 401 ? `Сохранённый ключ не работает: ${keyInfo(TOKEN)}.\nСкопируй ключ заново целиком и вставь сюда.` : 'Нет связи с GitHub: ' + e.message, 'bad');
+  }
+})();
