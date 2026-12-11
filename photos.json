@@ -146,15 +146,5 @@
    "date": "12/2025"
   }
  ],
- "now": [
-  {
-   "type": "photo",
-   "src": "now/mxjegf5c5a7.jpg",
-   "thumb": "now/mxjegf5c5a7_t.jpg",
-   "w": 923,
-   "h": 2000,
-   "text": "Свйт почти готов",
-   "date": "2026-12-11"
-  }
- ]
+ "now": []
 }
