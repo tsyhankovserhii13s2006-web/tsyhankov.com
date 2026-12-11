@@ -146,5 +146,15 @@
    "date": "12/2025"
   }
  ],
- "now": []
+ "now": [
+  {
+   "type": "photo",
+   "src": "now/mxjeo257cas.jpg",
+   "thumb": "now/mxjeo257cas_t.jpg",
+   "w": 2000,
+   "h": 1500,
+   "text": "Красивый вид",
+   "date": "2026-12-11"
+  }
+ ]
 }
