@@ -84,7 +84,9 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => show
 // ---------- settings ----------
 $('s-token').value = TOKEN;
 $('s-save').onclick = async () => {
-  TOKEN = $('s-token').value.trim(); localStorage.setItem('gh_token', TOKEN);
+  const raw = $('s-token').value, m = raw.match(/(github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{20,})/);
+  if (!m) { msg('s-msg', raw.trim() ? 'Это не похоже на ключ GitHub — он начинается с github_pat_' : 'Поле пустое — вставь ключ (долгое нажатие → Вставить)', 'bad'); return; }
+  TOKEN = m[1]; $('s-token').value = TOKEN; localStorage.setItem('gh_token', TOKEN);
   msg('s-msg', 'Проверяю…');
   try { const r = await api(''); msg('s-msg', r.permissions && r.permissions.push ? '✓ Ключ работает, можно загружать' : 'Ключ видит сайт, но без права записи — включи Contents: Read and write', r.permissions && r.permissions.push ? 'ok' : 'bad'); }
   catch (e) { msg('s-msg', 'Ключ не подошёл: ' + e.message, 'bad'); }
