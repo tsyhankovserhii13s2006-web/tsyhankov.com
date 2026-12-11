@@ -76,6 +76,13 @@ nav.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1
   </div>
   <h2>Проекты</h2>
   <div class="card list" id="p-list"></div>
+  <h2>Моё фото «Обо мне»</h2>
+  <div class="card">
+    <div class="thumbs" id="a-th" style="grid-template-columns:1fr 2fr"></div>
+    <label class="pick"><input type="file" id="a-file" accept="image/*">Выбрать своё фото (лучше вертикальное)</label>
+    <button class="btn" id="a-go">Поставить на сайт</button>
+    <div class="msg" id="a-msg"></div>
+  </div>
 </section>
 
 <!-- NOW -->
@@ -152,7 +159,7 @@ nav.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1
 </nav>
 
 <script src="qr.js"></script>
-<script src="studio.js?v=4"></script>
+<script src="studio.js?v=5"></script>
 <script src="sw-reg.js"></script>
 </body>
 </html>

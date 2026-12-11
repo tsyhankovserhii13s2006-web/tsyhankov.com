@@ -129,7 +129,7 @@ async function loadProjects() {
   const sel = $('p-sel'), keep = sel.value;
   sel.innerHTML = '<option value="">+ Новый проект</option>' + DATA.projects.map(p => `<option value="${esc(p.id)}">${esc(p.title && (p.title.ru || p.title.de) || p.id)}</option>`).join('');
   if (keep && DATA.projects.some(p => p.id === keep)) sel.value = keep;
-  sel.onchange(); renderProjects();
+  sel.onchange(); renderProjects(); showAbout();
 }
 $('p-sel').onchange = () => { $('p-new').hidden = !!$('p-sel').value; };
 function renderProjects() {
@@ -188,6 +188,28 @@ $('p-go').onclick = async () => {
     $('p-sel').value = pid; loadProjects();
   } catch (e) { msg('p-msg', 'Ошибка: ' + e.message, 'bad'); }
   $('p-go').disabled = false;
+};
+
+// ---------- portrait for «Обо мне» ----------
+previews($('a-file'), 'a-th');
+async function showAbout() {
+  if (!DATA) return;
+  const a = DATA.about_photo;
+  if (a && a.src && !$('a-file').files.length) $('a-th').innerHTML = `<img src="${SITE + a.src}" alt="">`;
+}
+$('a-go').onclick = async () => {
+  if (!need()) return;
+  const f = $('a-file').files[0]; if (!f) return msg('a-msg', 'Выбери фото', 'bad');
+  $('a-go').disabled = true; msg('a-msg', 'Загружаю…');
+  try {
+    const im = await decode(f), r = await resize(im, 1400, .88), src = `photos/about/me_${rid(5)}.jpg`;
+    const sha = await putBlob(r.blob);
+    let old = null;
+    await commit('Студия: фото «Обо мне»', [{path: src, sha}], editPhotos(d => { old = d.about_photo && d.about_photo.src; d.about_photo = {src, w: r.w, h: r.h}; }));
+    if (old && old !== src) commit('Студия: убрать старое фото «Обо мне»', [{path: old, del: true}]).catch(() => {});
+    msg('a-msg', '✓ Готово. На сайте через 1–2 минуты.', 'ok'); $('a-file').value = ''; loadProjects();
+  } catch (e) { msg('a-msg', 'Ошибка: ' + e.message, 'bad'); }
+  $('a-go').disabled = false;
 };
 
 // ---------- now (stories) ----------
