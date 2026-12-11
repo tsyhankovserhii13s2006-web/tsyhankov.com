@@ -182,10 +182,67 @@ body.scrolled .top{box-shadow:0 6px 24px -18px rgba(22,36,29,.5)}
 .bs-card.on .snd{background:var(--green)}
 @media(max-width:600px){.bs-card{flex-basis:72vw}}
 
-/* Phones in dark mode (Samsung Internet etc.) force-darken pages and photos unless the site
-   declares its own dark styles. Declare them, with the same light palette, so photos keep original colour. */
-@media (prefers-color-scheme:dark){
-  :root{color-scheme:light dark;--bg:#f3ede2;--tile:#ebe4d6;--frame:#ffffff;--ink:#16241d;--green:#16241d;--soft:#7a7366;--gold:#a88447;--line:#ddd3c2}
-  html,body{background:#f3ede2;color:#16241d}
-  img,video{filter:none}
-}
+/* ---- themes: light (default) · dark green. Chosen with the ☾ button (auto = follows the phone).
+   Photos are never filtered; passe-partout frames stay light (beige) in the dark theme. ---- */
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--bg:#132019;--tile:#1a2a22;--frame:#efe7d8;--ink:#ece4d4;--green:#ece4d4;--soft:#a69d8c;--gold:#c4a46a;--line:#2c3d33}
+[data-theme=dark] body{background:var(--bg)}
+[data-theme=dark] .top{background:rgba(19,32,25,.92)}
+[data-theme=dark] .lead{color:#cfc6b4}
+[data-theme=dark] .split>p{color:#d9d0bf}
+[data-theme=dark] .lang-pop,[data-theme=dark] .theme-pop{background:#1c2d24;box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}
+[data-theme=dark] .lang-pop button:hover,[data-theme=dark] .dlangs button:hover,[data-theme=dark] .theme-pop button:hover,[data-theme=dark] .dthemes button:hover{background:rgba(255,255,255,.06)}
+[data-theme=dark] .lang-btn:hover,[data-theme=dark] .theme-btn:hover{background:rgba(255,255,255,.07)}
+[data-theme=dark] footer{background:#0c1510}
+[data-theme=dark] .btn{color:#132019}
+[data-theme=dark] .btn:hover{color:var(--green)}
+[data-theme=dark] .more:hover .ico,[data-theme=dark] .cue:hover,[data-theme=dark] .bs-nav .ico:hover{color:#132019}
+[data-theme=dark] .frame,[data-theme=dark] .bs-card{box-shadow:0 1px 2px rgba(0,0,0,.3),0 22px 46px -22px rgba(0,0,0,.75)}
+[data-theme=dark] .gear .ph span{color:#8b8270}
+[data-theme=dark] .drawer .shade{background:rgba(0,0,0,.5)}
+img,video{filter:none}
+
+/* theme switch (next to the flag) */
+.langs{display:flex;align-items:center;gap:2px}
+.theme-wrap{position:relative}
+.theme-btn{width:44px;height:44px;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;border-radius:50%;color:var(--green);transition:background .3s ease}
+.theme-btn:hover{background:rgba(22,36,29,.07)}
+.theme-btn svg,.theme-pop svg,.dthemes svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5}
+.theme-pop{position:absolute;right:-6px;top:52px;background:#fff;border-radius:14px;box-shadow:0 20px 50px -20px rgba(22,36,29,.45);padding:8px;min-width:170px;opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease);z-index:6}
+.theme-pop.open{opacity:1;transform:none;pointer-events:auto}
+.theme-pop button,.dthemes button{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;cursor:pointer;padding:10px 12px;border-radius:10px;font:inherit;font-size:14px;color:var(--ink);text-align:left;transition:background .25s ease}
+.theme-pop button:hover,.dthemes button:hover{background:#f3ede2}
+.theme-pop button.on,.dthemes button.on{font-weight:600}
+.dthemes{border-top:1px solid var(--line);padding-top:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.dthemes button{flex-direction:column;gap:6px;font-size:12px;text-align:center;padding:10px 4px}
+.drawer .dlangs{margin-top:auto}
+
+/* «Now»: vertical stories (photo or short video + caption) */
+.now{padding:10px 0 110px}
+.now .head{margin:0 5vw 30px}
+.now-card{flex:0 0 clamp(220px,22vw,320px);scroll-snap-align:start;display:flex;flex-direction:column;gap:12px}
+.now-card .media{background:var(--frame);padding:10px;position:relative;cursor:pointer;box-shadow:0 1px 2px rgba(22,36,29,.06),0 18px 40px -22px rgba(22,36,29,.28);transition:transform .7s var(--ease)}
+.now-card .media:hover{transform:translateY(-6px)}
+.now-card video,.now-card img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#0f1813}
+.now-card .snd{position:absolute;right:20px;bottom:20px;width:40px;height:40px;border:0;background:rgba(15,24,19,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#efe7d8}
+.now-card .snd svg{width:18px;height:18px}
+.now-card.on .snd{background:#16241d}
+.now-card .txt{font-family:var(--serif);font-size:19px;line-height:1.35;color:var(--green);padding:0 4px;white-space:pre-line}
+.now-card .when{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);padding:0 4px}
+@media(max-width:600px){.now-card{flex-basis:72vw}}
+[data-theme=dark] .now-card .media{box-shadow:0 1px 2px rgba(0,0,0,.3),0 22px 46px -22px rgba(0,0,0,.75)}
+[data-theme=dark] .now-card.on .snd{background:#c4a46a}
+
+/* client gallery page */
+.gal-top{text-align:center;padding:60px 5vw 40px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:0 4vw 100px}
+.gal-grid figure{background:var(--frame);padding:8px;position:relative;cursor:zoom-in}
+.gal-grid img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.gal-grid figure.port img{aspect-ratio:2/3}
+.gal-grid .dl{position:absolute;right:14px;bottom:14px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(15,24,19,.55);color:#efe7d8;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.gal-grid .dl svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
+.gal-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.gal-actions .btn{align-self:center;cursor:pointer;font-family:var(--sans)}
+.gal-note{font-size:13px;color:var(--soft);max-width:34em}
+@media(max-width:520px){.gal-grid{grid-template-columns:1fr 1fr;gap:8px;padding:0 3vw 80px}.gal-grid figure{padding:5px}}
+@media(max-width:520px){.bar{padding:10px 3vw}.theme-btn,.lang-btn{width:38px}.lang-btn{margin-right:-6px}.brand{font-size:15px;letter-spacing:.13em;margin-right:-.13em}}

@@ -1,6 +1,8 @@
 // Languages: de (default), en, ru, uk. Elements with data-i18n="key" get their text replaced.
 const I18N = {
   de: {
+    now_title: 'Aktuell', th_light: 'Hell', th_dark: 'Dunkel', th_auto: 'Auto', theme: 'Design',
+    g_all: 'Alle herunterladen (ZIP)', g_note: 'Fotos in hoher Qualität. Tippen zum Ansehen, ↓ zum Speichern.', g_missing: 'Galerie nicht gefunden.', g_zip: 'ZIP wird erstellt …',
     menu: 'Menü', lang_name: 'Deutsch',
     backstage_title: 'Backstage',
     view_project: 'Projekt ansehen', all_projects: 'Alle Projekte', fullscreen: 'Vollbild', photos_word: 'Fotos',
@@ -22,6 +24,8 @@ const I18N = {
     alt: 'Foto von Serhii Tsyhankov'
   },
   en: {
+    now_title: 'Now', th_light: 'Light', th_dark: 'Dark', th_auto: 'Auto', theme: 'Theme',
+    g_all: 'Download all (ZIP)', g_note: 'High-quality photos. Tap to view, ↓ to save.', g_missing: 'Gallery not found.', g_zip: 'Creating ZIP …',
     menu: 'Menu', lang_name: 'English',
     backstage_title: 'Behind the scenes',
     view_project: 'View project', all_projects: 'All projects', fullscreen: 'Full screen', photos_word: 'photos',
@@ -43,6 +47,8 @@ const I18N = {
     alt: 'Photo by Serhii Tsyhankov'
   },
   ru: {
+    now_title: 'Сейчас', th_light: 'Светлая', th_dark: 'Тёмная', th_auto: 'Авто', theme: 'Тема',
+    g_all: 'Скачать все (ZIP)', g_note: 'Фото в высоком качестве. Нажмите, чтобы посмотреть, ↓ — чтобы сохранить.', g_missing: 'Галерея не найдена.', g_zip: 'Собираю ZIP …',
     menu: 'Меню', lang_name: 'Русский',
     backstage_title: 'Бэкстейдж',
     view_project: 'Смотреть проект', all_projects: 'Все проекты', fullscreen: 'На весь экран', photos_word: 'фото',
@@ -64,6 +70,8 @@ const I18N = {
     alt: 'Фото: Сергей Цыганков'
   },
   uk: {
+    now_title: 'Зараз', th_light: 'Світла', th_dark: 'Темна', th_auto: 'Авто', theme: 'Тема',
+    g_all: 'Завантажити все (ZIP)', g_note: 'Фото у високій якості. Натисніть, щоб переглянути, ↓ — щоб зберегти.', g_missing: 'Галерею не знайдено.', g_zip: 'Створюю ZIP …',
     menu: 'Меню', lang_name: 'Українська',
     backstage_title: 'Бекстейдж',
     view_project: 'Дивитися проєкт', all_projects: 'Усі проєкти', fullscreen: 'На весь екран', photos_word: 'фото',
@@ -119,6 +127,30 @@ function applyLang(l) {
   document.dispatchEvent(new Event('langchange'));
 }
 
+
+// ---- theme: light / dark (green) / auto (follows the phone). Stored in localStorage «theme».
+const TH_ICON = {
+  light: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>',
+  dark: '<svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
+  auto: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17A8.5 8.5 0 0 0 12 3.5z" fill="currentColor"/></svg>'
+};
+const THEMES = ['light', 'dark', 'auto'];
+const darkMQ = matchMedia('(prefers-color-scheme: dark)');
+const themeMode = () => localStorage.getItem('theme') || 'auto';
+function applyTheme(m) {
+  if (m) localStorage.setItem('theme', m);
+  m = themeMode();
+  const dark = m === 'dark' || (m === 'auto' && darkMQ.matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  const tc = document.querySelector('meta[name=theme-color]'); if (tc) tc.content = dark ? '#132019' : '#f3ede2';
+  document.querySelectorAll('.theme-btn').forEach(b => b.innerHTML = TH_ICON[m]);
+  document.querySelectorAll('[data-th]').forEach(b => b.classList.toggle('on', b.dataset.th === m));
+}
+darkMQ.addEventListener && darkMQ.addEventListener('change', () => applyTheme());
+function themeButtons(box, after) {
+  THEMES.forEach(m => { const b = document.createElement('button'); b.dataset.th = m; b.innerHTML = TH_ICON[m] + '<span data-i18n="th_' + m + '">' + t('th_' + m) + '</span>'; b.onclick = () => { applyTheme(m); after && after(); }; box.appendChild(b); });
+}
+
 // header: ☰ menu (left) · wordmark (centre) · round flag (right)
 function buildHeader() {
   const bar = document.querySelector('.bar'); if (!bar) return;
@@ -134,6 +166,7 @@ function buildHeader() {
   const dl = document.createElement('div'); dl.className = 'dlangs';
   LANGS.forEach(l => { const b = document.createElement('button'); b.dataset.l = l; b.innerHTML = flag(l) + '<span>' + LNAME[l] + '</span>'; b.onclick = () => { applyLang(l); close(); }; dl.appendChild(b); });
   aside.appendChild(dl);
+  const dt = document.createElement('div'); dt.className = 'dthemes'; themeButtons(dt, () => close()); aside.appendChild(dt);
   document.body.appendChild(drawer);
   const open = () => { drawer.classList.add('open'); document.body.style.overflow = 'hidden'; };
   const close = () => { drawer.classList.remove('open'); document.body.style.overflow = ''; };
@@ -143,10 +176,13 @@ function buildHeader() {
   aside.querySelectorAll('.dnav a').forEach(a => a.addEventListener('click', close));
   addEventListener('keydown', e => { if (e.key === 'Escape') { close(); if (pop) pop.classList.remove('open'); } });
   if (langs) {
-    langs.innerHTML = '<button class="lang-btn" aria-label="Language"></button><div class="lang-pop"></div>';
-    var pop = langs.querySelector('.lang-pop');
+    langs.innerHTML = '<div class="theme-wrap"><button class="theme-btn" aria-label="Theme"></button><div class="theme-pop"></div></div><div style="position:relative"><button class="lang-btn" aria-label="Language"></button><div class="lang-pop"></div></div>';
+    var pop = langs.querySelector('.lang-pop'), tpop = langs.querySelector('.theme-pop');
+    themeButtons(tpop, () => tpop.classList.remove('open'));
+    langs.querySelector('.theme-btn').onclick = e => { e.stopPropagation(); pop.classList.remove('open'); tpop.classList.toggle('open'); };
+    document.addEventListener('click', e => { if (!tpop.contains(e.target)) tpop.classList.remove('open'); });
     LANGS.forEach(l => { const b = document.createElement('button'); b.dataset.l = l; b.innerHTML = flag(l) + '<span>' + LNAME[l] + '</span>'; b.onclick = () => { applyLang(l); pop.classList.remove('open'); }; pop.appendChild(b); });
-    langs.querySelector('.lang-btn').onclick = e => { e.stopPropagation(); pop.classList.toggle('open'); };
+    langs.querySelector('.lang-btn').onclick = e => { e.stopPropagation(); tpop.classList.remove('open'); pop.classList.toggle('open'); };
     document.addEventListener('click', e => { if (!langs.contains(e.target)) pop.classList.remove('open'); });
   }
 }
@@ -155,4 +191,5 @@ document.addEventListener('DOMContentLoaded', () => {
   buildHeader();
   const y = document.getElementById('y'); if (y) y.textContent = new Date().getFullYear();
   applyLang(LANG);
+  applyTheme();
 });

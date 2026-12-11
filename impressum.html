@@ -7,10 +7,14 @@
 <meta name="supported-color-schemes" content="light dark">
 <meta name="darkreader-lock">
 <meta name="theme-color" content="#f3ede2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
 <title>Impressum · Serhii Tsyhankov</title>
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
+<script>(function(){var m=localStorage.getItem("theme")||"auto",d=m=="dark"||(m=="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light"})()</script>
 </head>
 <body>
 <header class="top"><div class="bar">
@@ -52,5 +56,6 @@
 </footer>
 <script src="i18n.js"></script>
 <script src="fx.js"></script>
+<script src="sw-reg.js"></script>
 </body>
 </html>
