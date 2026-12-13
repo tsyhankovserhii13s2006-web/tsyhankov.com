@@ -5,28 +5,28 @@
  "photos": [
   {
    "file": "001_adventslauf-rietberg.jpg",
-   "w": 2395,
+   "w": 2398,
    "h": 3600
   },
   {
    "file": "002_adventslauf-rietberg.jpg",
-   "w": 3600,
-   "h": 2398
+   "w": 2398,
+   "h": 3600
   },
   {
    "file": "003_adventslauf-rietberg.jpg",
-   "w": 3600,
-   "h": 2398
+   "w": 2398,
+   "h": 3600
   },
   {
    "file": "004_adventslauf-rietberg.jpg",
    "w": 3600,
-   "h": 2395
+   "h": 2398
   },
   {
    "file": "005_adventslauf-rietberg.jpg",
    "w": 3600,
-   "h": 2395
+   "h": 2398
   },
   {
    "file": "006_adventslauf-rietberg.jpg",
@@ -45,13 +45,13 @@
   },
   {
    "file": "009_adventslauf-rietberg.jpg",
-   "w": 3600,
-   "h": 2398
+   "w": 2399,
+   "h": 3600
   },
   {
    "file": "010_adventslauf-rietberg.jpg",
-   "w": 3600,
-   "h": 2398
+   "w": 2398,
+   "h": 3600
   },
   {
    "file": "011_adventslauf-rietberg.jpg",
@@ -61,7 +61,7 @@
   {
    "file": "012_adventslauf-rietberg.jpg",
    "w": 3600,
-   "h": 2395
+   "h": 2398
   },
   {
    "file": "013_adventslauf-rietberg.jpg",
@@ -91,7 +91,7 @@
   {
    "file": "018_adventslauf-rietberg.jpg",
    "w": 3600,
-   "h": 2395
+   "h": 2399
   },
   {
    "file": "019_adventslauf-rietberg.jpg",
@@ -106,7 +106,7 @@
   {
    "file": "021_adventslauf-rietberg.jpg",
    "w": 3600,
-   "h": 2395
+   "h": 2398
   },
   {
    "file": "022_adventslauf-rietberg.jpg",
@@ -120,8 +120,463 @@
   },
   {
    "file": "024_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "025_adventslauf-rietberg.jpg",
    "w": 3600,
    "h": 2398
+  },
+  {
+   "file": "026_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "027_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "028_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "029_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "030_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "031_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "032_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "033_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "034_adventslauf-rietberg.jpg",
+   "w": 2195,
+   "h": 3295
+  },
+  {
+   "file": "035_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "036_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "037_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "038_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "039_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "040_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "041_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "042_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "043_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "044_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "045_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "046_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "047_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "048_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "049_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "050_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "051_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "052_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "053_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "054_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "055_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "056_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "057_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "058_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "059_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "060_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "061_adventslauf-rietberg.jpg",
+   "w": 2393,
+   "h": 3592
+  },
+  {
+   "file": "062_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "063_adventslauf-rietberg.jpg",
+   "w": 2297,
+   "h": 3448
+  },
+  {
+   "file": "064_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "065_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "066_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "067_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "068_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "069_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "070_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "071_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "072_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "073_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "074_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "075_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "076_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "077_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "078_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "079_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "080_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "081_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "082_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "083_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "084_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "085_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "086_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "087_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "088_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "089_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "090_adventslauf-rietberg.jpg",
+   "w": 2395,
+   "h": 3600
+  },
+  {
+   "file": "091_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "092_adventslauf-rietberg.jpg",
+   "w": 3592,
+   "h": 2393
+  },
+  {
+   "file": "093_adventslauf-rietberg.jpg",
+   "w": 2399,
+   "h": 3600
+  },
+  {
+   "file": "094_adventslauf-rietberg.jpg",
+   "w": 2399,
+   "h": 3600
+  },
+  {
+   "file": "095_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "096_adventslauf-rietberg.jpg",
+   "w": 2395,
+   "h": 3600
+  },
+  {
+   "file": "097_adventslauf-rietberg.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "098_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "099_adventslauf-rietberg.jpg",
+   "w": 2395,
+   "h": 3600
+  },
+  {
+   "file": "100_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "101_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "102_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "103_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "104_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "105_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "106_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2399
+  },
+  {
+   "file": "107_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "108_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "109_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "110_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "111_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "112_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "113_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "114_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "115_adventslauf-rietberg.jpg",
+   "w": 3600,
+   "h": 2396
   }
  ]
 }
