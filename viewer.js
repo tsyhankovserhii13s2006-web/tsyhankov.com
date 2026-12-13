@@ -1,6 +1,20 @@
 // Full-screen photo viewer. Photos are never cropped.
 // On a phone held upright, a horizontal photo is turned sideways (screen.orientation.lock where the
 // browser allows it, otherwise the picture itself is rotated 90°). The ⟳ button toggles this by hand.
+// Rows for galleries: horizontal photos alone, vertical photos side by side in pairs.
+// A vertical photo takes the next vertical one within 3 places as its partner (order kept otherwise).
+window.pairRows = list => {
+  const rest = [...list], rows = [];
+  while (rest.length) {
+    const a = rest.shift();
+    if (a.w < a.h) {
+      const k = rest.slice(0, 3).findIndex(b => b.w < b.h);
+      if (k >= 0) { rows.push([a, rest.splice(k, 1)[0]]); continue; }
+    }
+    rows.push([a]);
+  }
+  return rows;
+};
 window.Viewer = (() => {
   const el = document.createElement('div');
   el.className = 'lb'; el.hidden = true;
@@ -18,8 +32,9 @@ window.Viewer = (() => {
   function layout() {
     const p = list[cur]; if (!p) return;
     const portraitScreen = innerHeight > innerWidth, wideImg = p.w > p.h;
-    const auto = touch && portraitScreen && wideImg;
-    el.classList.toggle('turned', manual === null ? auto : manual);
+    // photo opens as it is; the ⟳ button turns a horizontal photo sideways to fill an upright phone
+    el.classList.toggle('turned', !!manual && portraitScreen);
+    el.classList.toggle('can-rot', touch && portraitScreen && wideImg);
   }
   function show(i) {
     cur = (i + list.length) % list.length; manual = null;
@@ -27,8 +42,6 @@ window.Viewer = (() => {
     count.textContent = `${cur + 1} / ${list.length}`;
     layout();
     const p = list[cur];
-    if (touch && screen.orientation && screen.orientation.lock && document.fullscreenElement)
-      screen.orientation.lock(p.w > p.h ? 'landscape' : 'portrait').then(layout).catch(() => {});
   }
   function open(photos, i) {
     list = photos; el.hidden = false; document.body.style.overflow = 'hidden';
@@ -44,7 +57,7 @@ window.Viewer = (() => {
   el.querySelector('.x').onclick = close;
   el.querySelector('.prev').onclick = e => { e.stopPropagation(); show(cur - 1); };
   el.querySelector('.next').onclick = e => { e.stopPropagation(); show(cur + 1); };
-  el.querySelector('.rot').onclick = e => { e.stopPropagation(); manual = !el.classList.contains('turned'); el.classList.toggle('turned', manual); };
+  el.querySelector('.rot').onclick = e => { e.stopPropagation(); manual = !manual; layout(); };
   el.onclick = e => { if (e.target === el) close(); };
   document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && !el.hidden) close(); });
   addEventListener('resize', layout);

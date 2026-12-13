@@ -267,3 +267,13 @@ img,video{filter:none}
 .socials a{display:inline-flex;align-items:center;gap:9px;padding:9px 15px 9px 11px;border:1px solid var(--line);border-radius:999px;font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:var(--ink);transition:border-color .2s,background .2s}
 .socials a:hover{border-color:var(--gold);background:rgba(196,164,106,.08)}
 .socials svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* rows: horizontal alone, vertical photos in pairs side by side */
+.grow,.prow{display:flex;justify-content:center;gap:clamp(10px,3vw,48px);width:100%}
+.grow.pair figure,.prow.pair .frame{flex:1 1 0;min-width:0;width:auto;max-width:min(46%,62vh)}
+.grow.pair img,.prow.pair .frame img{width:100%;max-height:none}
+@media(max-width:520px){.grow.pair figure,.prow.pair .frame{max-width:none;padding:5px}.grow,.prow{gap:8px}}
+/* viewer: rotate button only for a horizontal photo on an upright phone */
+@media(pointer:coarse){.lb .rot{display:none}.lb.can-rot .rot{display:flex;width:auto;padding:0 18px;border-radius:26px;gap:8px;font:500 12px var(--sans);letter-spacing:.12em;color:#efe7d8;left:50%;right:auto;transform:translateX(-50%);bottom:28px}}
+.grow:not(.pair) figure,.prow:not(.pair) .frame{flex:0 0 auto}
+.grow:not(.pair) figure.port img,.prow:not(.pair) .frame.port img{width:auto;height:min(84vh,130vw);max-height:none}

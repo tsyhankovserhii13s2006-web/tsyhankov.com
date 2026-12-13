@@ -23,16 +23,19 @@
     const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = p.file; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
-  photos.forEach((p, i) => {
-    // One photo per row; the frame follows the photo's own orientation (never cropped).
+  const rows = pairRows(photos), order = rows.flat();
+  let i = 0;
+  rows.forEach(r => { const row = document.createElement('div'); row.className = 'grow' + (r.length > 1 ? ' pair' : ''); grid.appendChild(row); r.forEach(p => add(p, i++, row)); });
+  function add(p, i, row) {
+    // Horizontal: alone in a row. Vertical: two side by side. Frames follow the photo (never cropped).
     const fig = document.createElement('figure'); fig.className = p.w < p.h ? 'port' : 'land';
     fig.innerHTML = `<img loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async" width="${p.w}" height="${p.h}"
       src="${p.thumbSrc}" srcset="${p.thumbSrc} 800w, ${p.full} ${Math.max(p.w, p.h)}w"
-      sizes="(max-width: 700px) 94vw, 80vw" alt=""><button class="dl" aria-label="download">${DL}</button>`;
-    fig.onclick = () => Viewer.open(photos, i);
+      sizes="${p.w < p.h ? '(max-width: 700px) 48vw, 40vw' : '(max-width: 700px) 94vw, 80vw'}" alt=""><button class="dl" aria-label="download">${DL}</button>`;
+    fig.onclick = () => Viewer.open(order, i);
     fig.querySelector('.dl').onclick = e => { e.stopPropagation(); save(p); };
-    grid.appendChild(fig);
-  });
+    row.appendChild(fig);
+  }
   // --- minimal ZIP writer (stored, no compression: JPEGs are already compressed)
   const CRC = new Uint32Array(256).map((_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });
   const crc32 = u => { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = CRC[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };

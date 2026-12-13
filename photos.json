@@ -852,18 +852,6 @@
  "now": [
   {
    "type": "video",
-   "src": "now/dortmund-galopp-2026-video.mp4",
-   "poster": "now/dortmund-galopp-2026-video.jpg",
-   "date": "2026-12-13",
-   "text": {
-    "de": "Galopprennen in Dortmund-Wambel – Pferde, Matsch und echte Rennbahn-Atmosphäre. Ein toller Tag an der Bahn!",
-    "en": "Horse racing at Dortmund-Wambel – horses, mud and real racecourse atmosphere. A great day at the track!",
-    "ru": "Скачки в Дортмунд-Вамбеле — лошади, грязь и настоящая атмосфера ипподрома. Отличный день на трассе!",
-    "uk": "Перегони в Дортмунд-Вамбелі — коні, багнюка і справжня атмосфера іподрому. Чудовий день на трасі!"
-   }
-  },
-  {
-   "type": "video",
    "src": "now/rietberg-2026-video.mp4",
    "poster": "now/rietberg-2026-video.jpg",
    "date": "2026-12-12",
@@ -872,6 +860,18 @@
     "en": "At the 19th Rietberg Advent Run – a great Christmas market, amazing atmosphere, torches and packed streets. Thanks for this evening!",
     "ru": "Был на 19-м Адвентслауфе в Ритберге — классная ярмарка, отличная атмосфера, факелы и полные улицы. Спасибо за этот вечер!",
     "uk": "Був на 19-му Адвентслауфі в Рітберзі — класний ярмарок, чудова атмосфера, факели й повні вулиці. Дякую за цей вечір!"
+   }
+  },
+  {
+   "type": "video",
+   "src": "now/dortmund-galopp-2026-video.mp4",
+   "poster": "now/dortmund-galopp-2026-video.jpg",
+   "date": "2026-12-13",
+   "text": {
+    "de": "Galopprennen in Dortmund-Wambel – Pferde, Matsch und echte Rennbahn-Atmosphäre. Ein toller Tag an der Bahn!",
+    "en": "Horse racing at Dortmund-Wambel – horses, mud and real racecourse atmosphere. A great day at the track!",
+    "ru": "Скачки в Дортмунд-Вамбеле — лошади, грязь и настоящая атмосфера ипподрома. Отличный день на трассе!",
+    "uk": "Перегони в Дортмунд-Вамбелі — коні, багнюка і справжня атмосфера іподрому. Чудовий день на трасі!"
    }
   }
  ],
