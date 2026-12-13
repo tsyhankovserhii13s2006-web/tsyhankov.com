@@ -24,8 +24,11 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
   photos.forEach((p, i) => {
-    const fig = document.createElement('figure'); fig.className = p.w < p.h ? 'port' : '';
-    fig.innerHTML = `<img loading="lazy" src="${p.thumbSrc}" alt=""><button class="dl" aria-label="download">${DL}</button>`;
+    // One photo per row; the frame follows the photo's own orientation (never cropped).
+    const fig = document.createElement('figure'); fig.className = p.w < p.h ? 'port' : 'land';
+    fig.innerHTML = `<img loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async" width="${p.w}" height="${p.h}"
+      src="${p.thumbSrc}" srcset="${p.thumbSrc} 800w, ${p.full} ${Math.max(p.w, p.h)}w"
+      sizes="(max-width: 700px) 94vw, 80vw" alt=""><button class="dl" aria-label="download">${DL}</button>`;
     fig.onclick = () => Viewer.open(photos, i);
     fig.querySelector('.dl').onclick = e => { e.stopPropagation(); save(p); };
     grid.appendChild(fig);

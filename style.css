@@ -235,16 +235,18 @@ img,video{filter:none}
 
 /* client gallery page */
 .gal-top{text-align:center;padding:60px 5vw 40px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:0 4vw 100px}
-.gal-grid figure{background:var(--frame);padding:8px;position:relative;cursor:zoom-in}
-.gal-grid img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
-.gal-grid figure.port img{aspect-ratio:2/3}
+/* one photo per row, frame = the photo's own shape (vertical or horizontal), never cropped */
+.gal-grid{display:flex;flex-direction:column;align-items:center;gap:clamp(36px,6vw,90px);padding:0 5vw 100px}
+.gal-grid figure{background:var(--frame);padding:clamp(10px,1.6vw,22px);position:relative;cursor:zoom-in;margin:0;width:fit-content;max-width:100%;box-shadow:0 1px 2px rgba(22,36,29,.06),0 18px 40px -22px rgba(22,36,29,.28)}
+.gal-grid img{display:block;width:auto;height:auto;max-width:100%;max-height:84vh;object-fit:contain}
+.gal-grid figure.port img{max-height:88vh}
+[data-theme=dark] .gal-grid figure{box-shadow:0 1px 2px rgba(0,0,0,.3),0 22px 46px -22px rgba(0,0,0,.75)}
 .gal-grid .dl{position:absolute;right:14px;bottom:14px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(15,24,19,.55);color:#efe7d8;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .gal-grid .dl svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
 .gal-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .gal-actions .btn{align-self:center;cursor:pointer;font-family:var(--sans)}
 .gal-note{font-size:13px;color:var(--soft);max-width:34em}
-@media(max-width:520px){.gal-grid{grid-template-columns:1fr 1fr;gap:8px;padding:0 3vw 80px}.gal-grid figure{padding:5px}}
+@media(max-width:520px){.gal-grid{gap:26px;padding:0 3vw 80px}.gal-grid figure{padding:7px}.gal-grid .dl{right:12px;bottom:12px}}
 @media(max-width:520px){.bar{padding:10px 3vw}.theme-btn,.lang-btn{width:38px}.lang-btn{margin-right:-6px}.brand{font-size:15px;letter-spacing:.13em;margin-right:-.13em}}
 
 /* about: small book-style portrait, text flows to the right and below (≈ 6 lines high) */

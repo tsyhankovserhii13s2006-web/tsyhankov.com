@@ -1,6 +1,175 @@
 {
  "projects": [
   {
+   "id": "adventslauf-rietberg",
+   "title": {
+    "de": "Adventslauf · Rietberg",
+    "en": "Advent run · Rietberg",
+    "ru": "Адвентслауф · Ритберг",
+    "uk": "Адвентслауф · Ритберг"
+   },
+   "date": "12/2026",
+   "cover": "photos/adventslauf-rietberg/111.jpg",
+   "photos": [
+    {
+     "full": "photos/adventslauf-rietberg/111.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/111.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/adventslauf-rietberg/016.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/016.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/019.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/019.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/009.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/009.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/002.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/002.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/028.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/028.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/027.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/027.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/031.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/031.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/034.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/034.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/051.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/051.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/057.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/057.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/058.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/058.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/061.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/061.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/064.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/064.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/066.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/066.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/067.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/067.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/070.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/070.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/077.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/077.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/085.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/085.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/087.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/087.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/089.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/089.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/093.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/093.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/adventslauf-rietberg/101.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/101.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/105.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/105.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/110.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/110.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/adventslauf-rietberg/112.jpg",
+     "thumb": "photos/adventslauf-rietberg/thumb/112.jpg",
+     "w": 1000,
+     "h": 665
+    }
+   ]
+  },
+  {
    "id": "tischtennis",
    "title": {
     "de": "Tischtennis · Bad Driburg",
@@ -146,7 +315,22 @@
    "date": "12/2025"
   }
  ],
- "now": [],
+ "now": [
+  {
+   "type": "photo",
+   "src": "now/rietberg-2026.jpg",
+   "thumb": "now/rietberg-2026_t.jpg",
+   "w": 1332,
+   "h": 2000,
+   "date": "2026-12-12",
+   "text": {
+    "de": "19. Rietberger Sparkassen-Adventslauf – Fackeln, Weihnachtsmarkt und eine tolle Stimmung. Danke für diesen besonderen Abend!",
+    "en": "19th Rietberg Sparkassen Advent Run – torches, Christmas market and a great atmosphere. Thank you for this special evening!",
+    "ru": "19-й Адвентслауф в Ритберге — факелы, рождественская ярмарка и отличная атмосфера. Спасибо за этот особенный вечер!",
+    "uk": "19-й Адвентслауф у Рітберзі — смолоскипи, різдвяний ярмарок і чудова атмосфера. Дякую за цей особливий вечір!"
+   }
+  }
+ ],
  "about_photo": {
   "src": "photos/about/me_9283u.jpg",
   "w": 931,
