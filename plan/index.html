@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16241d">
+<title>Planer · TSYHANKOV</title>
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-180.png">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="plan.css?v=3">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-top"><a class="brand" href="../">TSYHANKOV</a><span class="tag">Planer</span></div>
+  <div class="hero-main">
+    <p class="kicker">Сезон 2026 / 27</p>
+    <h1 id="next-title">Загрузка…</h1>
+    <p id="next-sub" class="next-sub"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<nav class="filters" id="filters"></nav>
+
+<main id="list" class="list"></main>
+
+<section class="people" id="people"></section>
+
+<footer class="foot">
+  <p>Приватная страница · обновлено <span id="upd"></span></p>
+  <p class="credits">Фото-примеры: Wikimedia Commons, авторы и лицензии указаны на карточках.</p>
+</footer>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-bg" data-close></div>
+  <article class="sheet-card" role="dialog" aria-modal="true">
+    <button class="x" data-close aria-label="Закрыть">✕</button>
+    <div id="sheet-body"></div>
+  </article>
+</div>
+
+<div class="lock" id="lock" hidden>
+  <div class="lock-in">
+    <div class="brand">TSYHANKOV</div>
+    <p>Эта страница открывается только по личной ссылке.</p>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="plan.js?v=2"></script>
+</body>
+</html>
