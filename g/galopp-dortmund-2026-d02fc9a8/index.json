@@ -1,0 +1,407 @@
+{
+ "title": "Galopprennen Dortmund-Wambel",
+ "date": "13.12.2026",
+ "created": "2026-12-16T00:36:28.419715+00:00",
+ "photos": [
+  {
+   "file": "001_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "002_galopp-dortmund.jpg",
+   "w": 1590,
+   "h": 2387
+  },
+  {
+   "file": "003_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "004_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "005_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "006_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "007_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "008_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "009_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "010_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "011_galopp-dortmund.jpg",
+   "w": 1411,
+   "h": 940
+  },
+  {
+   "file": "012_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "013_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "014_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "015_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "016_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "017_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "018_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "019_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "020_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "021_galopp-dortmund.jpg",
+   "w": 2398,
+   "h": 3600
+  },
+  {
+   "file": "022_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "023_galopp-dortmund.jpg",
+   "w": 3230,
+   "h": 2152
+  },
+  {
+   "file": "024_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "025_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "026_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "027_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "028_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "029_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "030_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "031_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "032_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "033_galopp-dortmund.jpg",
+   "w": 2638,
+   "h": 1757
+  },
+  {
+   "file": "034_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "035_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "036_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "037_galopp-dortmund.jpg",
+   "w": 2880,
+   "h": 1916
+  },
+  {
+   "file": "038_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "039_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "040_galopp-dortmund.jpg",
+   "w": 2795,
+   "h": 1860
+  },
+  {
+   "file": "041_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "042_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "043_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "044_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "045_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "046_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "047_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "048_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "049_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "050_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "051_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "052_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "053_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2395
+  },
+  {
+   "file": "054_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "055_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "056_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "057_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "058_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "059_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "060_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "061_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "062_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "063_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "064_galopp-dortmund.jpg",
+   "w": 2713,
+   "h": 1807
+  },
+  {
+   "file": "065_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "066_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "067_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "068_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "069_galopp-dortmund.jpg",
+   "w": 2018,
+   "h": 3029
+  },
+  {
+   "file": "070_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "071_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "072_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "073_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "074_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "075_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "076_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "077_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "078_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "079_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  },
+  {
+   "file": "080_galopp-dortmund.jpg",
+   "w": 3600,
+   "h": 2398
+  }
+ ]
+}
