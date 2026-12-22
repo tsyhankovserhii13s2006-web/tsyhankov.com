@@ -277,3 +277,10 @@ img,video{filter:none}
 @media(pointer:coarse){.lb .rot{display:none}.lb.can-rot .rot{display:flex;width:auto;padding:0 18px;border-radius:26px;gap:8px;font:500 12px var(--sans);letter-spacing:.12em;color:#efe7d8;left:50%;right:auto;transform:translateX(-50%);bottom:28px}}
 .grow:not(.pair) figure,.prow:not(.pair) .frame{flex:0 0 auto}
 .grow:not(.pair) figure.port img,.prow:not(.pair) .frame.port img{width:auto;height:min(84vh,130vw);max-height:none}
+
+/* partners / worked with */
+.partners .plogos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:48px 64px;padding:10px 0 20px}
+.partners .plogos a,.partners .plogos span{display:flex;align-items:center;justify-content:center;height:96px}
+.partners .plogos img{max-height:96px;max-width:180px;width:auto;filter:grayscale(1);opacity:.75;transition:filter .35s,opacity .35s}
+.partners .plogos a:hover img{filter:none;opacity:1}
+@media(max-width:600px){.partners .plogos{gap:32px 40px}.partners .plogos a,.partners .plogos span,.partners .plogos img{height:auto;max-height:72px}}
