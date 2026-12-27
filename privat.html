@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<meta name="darkreader-lock">
+<meta name="theme-color" content="#f3ede2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<title>Privat · Serhii Tsyhankov — Fotograf</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Serhii Tsyhankov – Sport- und Eventfotograf.">
+<meta property="og:title" content="Serhii Tsyhankov — Fotograf">
+<meta property="og:description" content="Fotograf – Sport, Events, Menschen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tsyhankov.com/">
+
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css?v=31">
+<script>(function(){var m=localStorage.getItem("theme")||"auto",d=m=="dark"||(m=="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light"})()</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Serhii Tsyhankov","jobTitle":"Fotograf","address":{"@type":"PostalAddress","addressLocality":"Salzkotten","addressCountry":"DE"}}
+</script>
+<style>
+.plock{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:14px}.plock[hidden]{display:none}
+.plock input{font:16px var(--sans);padding:12px 16px;border:1px solid var(--soft);background:transparent;color:inherit;min-width:230px}
+.plock .btn{align-self:center;cursor:pointer;font-family:var(--sans)}.plock p{width:100%;text-align:center;font-size:13px;min-height:1.4em;margin:0}
+.btn[hidden]{display:none}.psec{font-weight:500;margin:20px 0 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <nav class="main">
+    <a href="index.html#portfolio" data-i18n="nav_portfolio">Portfolio</a>
+    <a href="index.html#about" data-i18n="nav_about">Über mich</a>
+    <a href="technik.html" data-i18n="nav_gear">Technik</a>
+    <a href="index.html#kontakt" data-i18n="nav_contact">Kontakt</a>
+  </nav>
+  <a href="index.html" class="brand">TSYHANKOV</a>
+  <div class="langs"></div>
+</div></header>
+
+<section class="gal-top">
+  <p class="eyebrow">Serhii Tsyhankov · Fotograf</p>
+  <h1 data-p="t"></h1>
+  <p class="gal-note" data-p="n"></p>
+  <form id="lock" class="plock" hidden><input id="pw" type="password" autocomplete="off" required><button class="btn" id="go" data-p="o"></button><p id="err" role="alert"></p></form>
+  <div class="gal-actions" id="jump"></div>
+</section>
+<section class="gal-grid" id="pgrid"></section>
+<p style="text-align:center;padding:0 5vw 90px"><a class="btn" id="cost" data-p="c" hidden></a></p>
+
+<footer>
+  <a href="index.html" class="brand light">TSYHANKOV</a>
+  <div class="links"><span>© <span id="y"></span></span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+</footer>
+
+<script src="i18n.js?v=10"></script>
+<script src="viewer.js?v=3"></script>
+<script src="privat.js?v=4"></script>
+</body>
+</html>
