@@ -852,6 +852,18 @@
  "now": [
   {
    "type": "video",
+   "src": "now/kassel-huskies-2026-video.mp4",
+   "poster": "now/kassel-huskies-2026-video.jpg",
+   "date": "2026-12-28",
+   "text": {
+    "de": "Eishockey in Kassel: Huskies gegen Starbulls Rosenheim. Feuer, Lichtshow und volle Ränge – mein Abend an der Bande.",
+    "en": "Ice hockey in Kassel: Huskies vs. Starbulls Rosenheim. Fire, light show and packed stands – my evening at the boards.",
+    "ru": "Хоккей в Касселе: Huskies против Starbulls Rosenheim. Огонь, световое шоу и полные трибуны — мой вечер у бортика.",
+    "uk": "Хокей у Касселі: Huskies проти Starbulls Rosenheim. Вогонь, світлове шоу й повні трибуни — мій вечір біля бортика."
+   }
+  },
+  {
+   "type": "video",
    "src": "now/rietberg-2026-video.mp4",
    "poster": "now/rietberg-2026-video.jpg",
    "date": "2026-12-12",
