@@ -3,10 +3,10 @@
   {
    "id": "kassel-huskies",
    "title": {
-    "de": "Eishockey · Kassel Huskies",
-    "en": "Ice hockey · Kassel Huskies",
-    "ru": "Хоккей · Kassel Huskies",
-    "uk": "Хокей · Kassel Huskies"
+    "de": "Eishockey · Kassel Huskies – Starbulls Rosenheim",
+    "en": "Ice hockey · Kassel Huskies – Starbulls Rosenheim",
+    "ru": "Хоккей · Kassel Huskies – Starbulls Rosenheim",
+    "uk": "Хокей · Kassel Huskies – Starbulls Rosenheim"
    },
    "date": "12/2026",
    "cover": "photos/kassel-huskies/001.jpg",
@@ -52,6 +52,18 @@
      "thumb": "photos/kassel-huskies/thumb/005.jpg",
      "w": 666,
      "h": 1000
+    },
+    {
+     "full": "photos/starbulls-rosenheim/002.jpg",
+     "thumb": "photos/starbulls-rosenheim/thumb/002.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/starbulls-rosenheim/003.jpg",
+     "thumb": "photos/starbulls-rosenheim/thumb/003.jpg",
+     "w": 1000,
+     "h": 666
     },
     {
      "full": "photos/kassel-huskies/006.jpg",
@@ -180,373 +192,6 @@
      "h": 666
     },
     {
-     "full": "photos/kassel-huskies/068.jpg",
-     "thumb": "photos/kassel-huskies/thumb/068.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/069.jpg",
-     "thumb": "photos/kassel-huskies/thumb/069.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/070.jpg",
-     "thumb": "photos/kassel-huskies/thumb/070.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/071.jpg",
-     "thumb": "photos/kassel-huskies/thumb/071.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/085.jpg",
-     "thumb": "photos/kassel-huskies/thumb/085.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/072.jpg",
-     "thumb": "photos/kassel-huskies/thumb/072.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/073.jpg",
-     "thumb": "photos/kassel-huskies/thumb/073.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/074.jpg",
-     "thumb": "photos/kassel-huskies/thumb/074.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/027.jpg",
-     "thumb": "photos/kassel-huskies/thumb/027.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/028.jpg",
-     "thumb": "photos/kassel-huskies/thumb/028.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/075.jpg",
-     "thumb": "photos/kassel-huskies/thumb/075.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/029.jpg",
-     "thumb": "photos/kassel-huskies/thumb/029.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/076.jpg",
-     "thumb": "photos/kassel-huskies/thumb/076.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/077.jpg",
-     "thumb": "photos/kassel-huskies/thumb/077.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/030.jpg",
-     "thumb": "photos/kassel-huskies/thumb/030.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/078.jpg",
-     "thumb": "photos/kassel-huskies/thumb/078.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/031.jpg",
-     "thumb": "photos/kassel-huskies/thumb/031.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/032.jpg",
-     "thumb": "photos/kassel-huskies/thumb/032.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/033.jpg",
-     "thumb": "photos/kassel-huskies/thumb/033.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/034.jpg",
-     "thumb": "photos/kassel-huskies/thumb/034.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/035.jpg",
-     "thumb": "photos/kassel-huskies/thumb/035.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/036.jpg",
-     "thumb": "photos/kassel-huskies/thumb/036.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/037.jpg",
-     "thumb": "photos/kassel-huskies/thumb/037.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/038.jpg",
-     "thumb": "photos/kassel-huskies/thumb/038.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/079.jpg",
-     "thumb": "photos/kassel-huskies/thumb/079.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/080.jpg",
-     "thumb": "photos/kassel-huskies/thumb/080.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/081.jpg",
-     "thumb": "photos/kassel-huskies/thumb/081.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/039.jpg",
-     "thumb": "photos/kassel-huskies/thumb/039.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/040.jpg",
-     "thumb": "photos/kassel-huskies/thumb/040.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/041.jpg",
-     "thumb": "photos/kassel-huskies/thumb/041.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/042.jpg",
-     "thumb": "photos/kassel-huskies/thumb/042.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/043.jpg",
-     "thumb": "photos/kassel-huskies/thumb/043.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/044.jpg",
-     "thumb": "photos/kassel-huskies/thumb/044.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/045.jpg",
-     "thumb": "photos/kassel-huskies/thumb/045.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/046.jpg",
-     "thumb": "photos/kassel-huskies/thumb/046.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/047.jpg",
-     "thumb": "photos/kassel-huskies/thumb/047.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/082.jpg",
-     "thumb": "photos/kassel-huskies/thumb/082.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/048.jpg",
-     "thumb": "photos/kassel-huskies/thumb/048.jpg",
-     "w": 666,
-     "h": 1000
-    },
-    {
-     "full": "photos/kassel-huskies/049.jpg",
-     "thumb": "photos/kassel-huskies/thumb/049.jpg",
-     "w": 666,
-     "h": 1000
-    },
-    {
-     "full": "photos/kassel-huskies/050.jpg",
-     "thumb": "photos/kassel-huskies/thumb/050.jpg",
-     "w": 666,
-     "h": 1000
-    },
-    {
-     "full": "photos/kassel-huskies/051.jpg",
-     "thumb": "photos/kassel-huskies/thumb/051.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/052.jpg",
-     "thumb": "photos/kassel-huskies/thumb/052.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/053.jpg",
-     "thumb": "photos/kassel-huskies/thumb/053.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/054.jpg",
-     "thumb": "photos/kassel-huskies/thumb/054.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/055.jpg",
-     "thumb": "photos/kassel-huskies/thumb/055.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/056.jpg",
-     "thumb": "photos/kassel-huskies/thumb/056.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/057.jpg",
-     "thumb": "photos/kassel-huskies/thumb/057.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/058.jpg",
-     "thumb": "photos/kassel-huskies/thumb/058.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/059.jpg",
-     "thumb": "photos/kassel-huskies/thumb/059.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/060.jpg",
-     "thumb": "photos/kassel-huskies/thumb/060.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/061.jpg",
-     "thumb": "photos/kassel-huskies/thumb/061.jpg",
-     "w": 666,
-     "h": 1000
-    },
-    {
-     "full": "photos/kassel-huskies/062.jpg",
-     "thumb": "photos/kassel-huskies/thumb/062.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/063.jpg",
-     "thumb": "photos/kassel-huskies/thumb/063.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/064.jpg",
-     "thumb": "photos/kassel-huskies/thumb/064.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/kassel-huskies/084.jpg",
-     "thumb": "photos/kassel-huskies/thumb/084.jpg",
-     "w": 666,
-     "h": 1000
-    },
-    {
-     "full": "photos/kassel-huskies/065.jpg",
-     "thumb": "photos/kassel-huskies/thumb/065.jpg",
-     "w": 1000,
-     "h": 666
-    }
-   ]
-  },
-  {
-   "id": "starbulls-rosenheim",
-   "title": {
-    "de": "Eishockey · Starbulls Rosenheim",
-    "en": "Ice hockey · Starbulls Rosenheim",
-    "ru": "Хоккей · Starbulls Rosenheim",
-    "uk": "Хокей · Starbulls Rosenheim"
-   },
-   "date": "12/2026",
-   "cover": "photos/starbulls-rosenheim/043.jpg",
-   "photos": [
-    {
-     "full": "photos/starbulls-rosenheim/001.jpg",
-     "thumb": "photos/starbulls-rosenheim/thumb/001.jpg",
-     "w": 1000,
-     "h": 665
-    },
-    {
-     "full": "photos/starbulls-rosenheim/002.jpg",
-     "thumb": "photos/starbulls-rosenheim/thumb/002.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
-     "full": "photos/starbulls-rosenheim/003.jpg",
-     "thumb": "photos/starbulls-rosenheim/thumb/003.jpg",
-     "w": 1000,
-     "h": 666
-    },
-    {
      "full": "photos/starbulls-rosenheim/004.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/004.jpg",
      "w": 1000,
@@ -649,8 +294,86 @@
      "h": 1000
     },
     {
+     "full": "photos/kassel-huskies/068.jpg",
+     "thumb": "photos/kassel-huskies/thumb/068.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/069.jpg",
+     "thumb": "photos/kassel-huskies/thumb/069.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/070.jpg",
+     "thumb": "photos/kassel-huskies/thumb/070.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/071.jpg",
+     "thumb": "photos/kassel-huskies/thumb/071.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/085.jpg",
+     "thumb": "photos/kassel-huskies/thumb/085.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/072.jpg",
+     "thumb": "photos/kassel-huskies/thumb/072.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/073.jpg",
+     "thumb": "photos/kassel-huskies/thumb/073.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/074.jpg",
+     "thumb": "photos/kassel-huskies/thumb/074.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/027.jpg",
+     "thumb": "photos/kassel-huskies/thumb/027.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/028.jpg",
+     "thumb": "photos/kassel-huskies/thumb/028.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/075.jpg",
+     "thumb": "photos/kassel-huskies/thumb/075.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/021.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/021.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/029.jpg",
+     "thumb": "photos/kassel-huskies/thumb/029.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/076.jpg",
+     "thumb": "photos/kassel-huskies/thumb/076.jpg",
      "w": 1000,
      "h": 666
     },
@@ -679,8 +402,20 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/077.jpg",
+     "thumb": "photos/kassel-huskies/thumb/077.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/026.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/026.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/030.jpg",
+     "thumb": "photos/kassel-huskies/thumb/030.jpg",
      "w": 1000,
      "h": 666
     },
@@ -709,6 +444,18 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/078.jpg",
+     "thumb": "photos/kassel-huskies/thumb/078.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/031.jpg",
+     "thumb": "photos/kassel-huskies/thumb/031.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/031.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/031.jpg",
      "w": 1000,
@@ -723,6 +470,12 @@
     {
      "full": "photos/starbulls-rosenheim/033.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/033.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/032.jpg",
+     "thumb": "photos/kassel-huskies/thumb/032.jpg",
      "w": 1000,
      "h": 666
     },
@@ -757,14 +510,50 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/033.jpg",
+     "thumb": "photos/kassel-huskies/thumb/033.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/034.jpg",
+     "thumb": "photos/kassel-huskies/thumb/034.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/035.jpg",
+     "thumb": "photos/kassel-huskies/thumb/035.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/039.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/039.jpg",
      "w": 1000,
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/036.jpg",
+     "thumb": "photos/kassel-huskies/thumb/036.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/040.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/040.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/037.jpg",
+     "thumb": "photos/kassel-huskies/thumb/037.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/038.jpg",
+     "thumb": "photos/kassel-huskies/thumb/038.jpg",
      "w": 1000,
      "h": 666
     },
@@ -793,8 +582,20 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/080.jpg",
+     "thumb": "photos/kassel-huskies/thumb/080.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/045.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/045.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/081.jpg",
+     "thumb": "photos/kassel-huskies/thumb/081.jpg",
      "w": 1000,
      "h": 666
     },
@@ -811,6 +612,12 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/039.jpg",
+     "thumb": "photos/kassel-huskies/thumb/039.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/048.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/048.jpg",
      "w": 1000,
@@ -823,8 +630,50 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/040.jpg",
+     "thumb": "photos/kassel-huskies/thumb/040.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/041.jpg",
+     "thumb": "photos/kassel-huskies/thumb/041.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/042.jpg",
+     "thumb": "photos/kassel-huskies/thumb/042.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/043.jpg",
+     "thumb": "photos/kassel-huskies/thumb/043.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/044.jpg",
+     "thumb": "photos/kassel-huskies/thumb/044.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/045.jpg",
+     "thumb": "photos/kassel-huskies/thumb/045.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/050.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/050.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/046.jpg",
+     "thumb": "photos/kassel-huskies/thumb/046.jpg",
      "w": 1000,
      "h": 666
     },
@@ -841,6 +690,18 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/047.jpg",
+     "thumb": "photos/kassel-huskies/thumb/047.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/082.jpg",
+     "thumb": "photos/kassel-huskies/thumb/082.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/053.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/053.jpg",
      "w": 1000,
@@ -853,8 +714,44 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/048.jpg",
+     "thumb": "photos/kassel-huskies/thumb/048.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/kassel-huskies/049.jpg",
+     "thumb": "photos/kassel-huskies/thumb/049.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/kassel-huskies/050.jpg",
+     "thumb": "photos/kassel-huskies/thumb/050.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
      "full": "photos/starbulls-rosenheim/055.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/055.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/051.jpg",
+     "thumb": "photos/kassel-huskies/thumb/051.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/052.jpg",
+     "thumb": "photos/kassel-huskies/thumb/052.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/053.jpg",
+     "thumb": "photos/kassel-huskies/thumb/053.jpg",
      "w": 1000,
      "h": 666
     },
@@ -871,14 +768,92 @@
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/054.jpg",
+     "thumb": "photos/kassel-huskies/thumb/054.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/055.jpg",
+     "thumb": "photos/kassel-huskies/thumb/055.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/058.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/058.jpg",
      "w": 1000,
      "h": 666
     },
     {
+     "full": "photos/kassel-huskies/056.jpg",
+     "thumb": "photos/kassel-huskies/thumb/056.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
      "full": "photos/starbulls-rosenheim/059.jpg",
      "thumb": "photos/starbulls-rosenheim/thumb/059.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/057.jpg",
+     "thumb": "photos/kassel-huskies/thumb/057.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/058.jpg",
+     "thumb": "photos/kassel-huskies/thumb/058.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/059.jpg",
+     "thumb": "photos/kassel-huskies/thumb/059.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/060.jpg",
+     "thumb": "photos/kassel-huskies/thumb/060.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/061.jpg",
+     "thumb": "photos/kassel-huskies/thumb/061.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/kassel-huskies/062.jpg",
+     "thumb": "photos/kassel-huskies/thumb/062.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/063.jpg",
+     "thumb": "photos/kassel-huskies/thumb/063.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/064.jpg",
+     "thumb": "photos/kassel-huskies/thumb/064.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/kassel-huskies/084.jpg",
+     "thumb": "photos/kassel-huskies/thumb/084.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/kassel-huskies/065.jpg",
+     "thumb": "photos/kassel-huskies/thumb/065.jpg",
      "w": 1000,
      "h": 666
     }
