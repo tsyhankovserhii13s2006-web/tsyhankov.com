@@ -96,13 +96,12 @@ const I18N = {
 const LANGS = ['de', 'en', 'ru', 'uk'];
 const NAMES = {de: 'Serhii Tsyhankov', en: 'Serhii Tsyhankov', ru: 'Сергей Цыганков', uk: 'Сергій Циганков'};
 
+// German for everyone at first; only a language picked by hand (flag menu or ?lang=) is remembered
 function pickLang() {
   const q = new URLSearchParams(location.search).get('lang');
-  if (LANGS.includes(q)) return q;
-  const s = localStorage.getItem('lang');
-  if (LANGS.includes(s)) return s;
-  const b = (navigator.language || 'de').slice(0, 2);
-  return LANGS.includes(b) ? b : 'de';
+  if (LANGS.includes(q)) { localStorage.setItem('langPick', q); return q; }
+  const s = localStorage.getItem('langPick');
+  return LANGS.includes(s) ? s : 'de';
 }
 let LANG = pickLang();
 const t = k => (I18N[LANG] && I18N[LANG][k]) || I18N.de[k] || k;
@@ -118,7 +117,7 @@ const LNAME = {de: 'Deutsch', en: 'English', ru: 'Русский', uk: 'Укра
 const flag = l => `<svg class="flag" viewBox="0 0 24 24"><clipPath id="c-${l}"><circle cx="12" cy="12" r="12"/></clipPath><g clip-path="url(#c-${l})">${FLAG[l]}</g></svg>`;
 
 function applyLang(l) {
-  LANG = l; localStorage.setItem('lang', l);
+  LANG = l;
   document.documentElement.lang = l;
   document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = t(e.dataset.i18n));
   document.querySelectorAll('[data-name]').forEach(e => e.textContent = NAMES[l]);
@@ -164,7 +163,7 @@ function buildHeader() {
   const aside = drawer.querySelector('aside');
   if (nav) { nav.className = 'dnav'; aside.appendChild(nav); }
   const dl = document.createElement('div'); dl.className = 'dlangs';
-  LANGS.forEach(l => { const b = document.createElement('button'); b.dataset.l = l; b.innerHTML = flag(l) + '<span>' + LNAME[l] + '</span>'; b.onclick = () => { applyLang(l); close(); }; dl.appendChild(b); });
+  LANGS.forEach(l => { const b = document.createElement('button'); b.dataset.l = l; b.innerHTML = flag(l) + '<span>' + LNAME[l] + '</span>'; b.onclick = () => { localStorage.setItem('langPick', l); applyLang(l); close(); }; dl.appendChild(b); });
   aside.appendChild(dl);
   const dt = document.createElement('div'); dt.className = 'dthemes'; themeButtons(dt, () => close()); aside.appendChild(dt);
   document.body.appendChild(drawer);
@@ -181,7 +180,7 @@ function buildHeader() {
     themeButtons(tpop, () => tpop.classList.remove('open'));
     langs.querySelector('.theme-btn').onclick = e => { e.stopPropagation(); pop.classList.remove('open'); tpop.classList.toggle('open'); };
     document.addEventListener('click', e => { if (!tpop.contains(e.target)) tpop.classList.remove('open'); });
-    LANGS.forEach(l => { const b = document.createElement('button'); b.dataset.l = l; b.innerHTML = flag(l) + '<span>' + LNAME[l] + '</span>'; b.onclick = () => { applyLang(l); pop.classList.remove('open'); }; pop.appendChild(b); });
+    LANGS.forEach(l => { const b = document.createElement('button'); b.dataset.l = l; b.innerHTML = flag(l) + '<span>' + LNAME[l] + '</span>'; b.onclick = () => { localStorage.setItem('langPick', l); applyLang(l); pop.classList.remove('open'); }; pop.appendChild(b); });
     langs.querySelector('.lang-btn').onclick = e => { e.stopPropagation(); tpop.classList.remove('open'); pop.classList.toggle('open'); };
     document.addEventListener('click', e => { if (!langs.contains(e.target)) pop.classList.remove('open'); });
   }
