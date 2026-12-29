@@ -13,5 +13,10 @@
     "name": "TuS Viktoria 1910 Rietberg",
     "logo": "partners/viktoria-rietberg.svg",
     "url": "https://www.viktoria-rietberg.de/"
+  },
+  {
+    "name": "EC Kassel Huskies",
+    "logo": "partners/kassel-huskies.png",
+    "url": "https://www.kassel-huskies.de/"
   }
 ]
