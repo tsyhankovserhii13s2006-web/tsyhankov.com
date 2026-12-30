@@ -286,3 +286,18 @@ footer .plogos a,footer .plogos span{display:flex;align-items:center;opacity:1}
 footer .plogos img{height:40px;width:auto;max-width:110px;filter:grayscale(1);opacity:.7;transition:filter .3s,opacity .3s}
 footer .plogos a:hover img{filter:none;opacity:1}
 @media(max-width:600px){footer .plogos img{height:32px}}
+
+/* viewer: white page around the photo, zoom with fingers / wheel, swipe to browse */
+.lb{background:#fff;overflow:hidden;touch-action:none;overscroll-behavior:contain;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.lb::backdrop{background:#fff}
+.lb .stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;will-change:transform}
+.lb img{max-width:calc(100vw - clamp(20px,5vw,90px));max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);cursor:zoom-in;-webkit-user-drag:none}
+.lb.turned img{max-width:calc(100vh - 28px);max-height:calc(100vw - 20px)}
+.lb.zoomed img{cursor:grab}
+.lb button{background:rgba(255,255,255,.8);box-shadow:0 0 0 1px rgba(22,36,29,.12)}
+.lb button:hover{background:#fff}
+.lb button svg{stroke:#16241d}
+.lb .count{color:#16241d;opacity:.55;pointer-events:none}
+.lb.zoomed .count,.lb.single .count,.lb.single .prev,.lb.single .next{display:none}
+@media(pointer:coarse){.lb.zoomed .rot{display:none}.lb.can-rot .count{bottom:92px}}
+.proj .frame{cursor:pointer}.proj .frame a{display:block}
