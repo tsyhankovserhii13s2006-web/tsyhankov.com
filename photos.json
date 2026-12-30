@@ -860,6 +860,451 @@
    ]
   },
   {
+   "id": "galopprennen-dortmund",
+   "title": {
+    "de": "Galopprennen · Dortmund-Wambel",
+    "en": "Horse racing · Dortmund-Wambel",
+    "ru": "Конные скачки · Дортмунд-Вамбель",
+    "uk": "Кінні перегони · Дортмунд-Вамбель"
+   },
+   "date": "12/2026",
+   "cover": "photos/galopprennen-dortmund/068.jpg",
+   "photos": [
+    {
+     "full": "photos/galopprennen-dortmund/001.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/001.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/002.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/002.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/003.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/003.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/004.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/004.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/005.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/005.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/006.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/006.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/007.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/007.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/008.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/008.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/009.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/009.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/010.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/010.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/011.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/011.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/012.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/012.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/013.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/013.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/014.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/014.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/015.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/015.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/016.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/016.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/017.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/017.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/018.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/018.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/019.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/019.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/020.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/020.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/021.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/021.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/022.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/022.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/023.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/023.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/024.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/024.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/025.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/025.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/026.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/026.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/027.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/027.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/028.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/028.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/029.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/029.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/030.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/030.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/031.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/031.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/032.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/032.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/033.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/033.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/034.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/034.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/035.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/035.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/036.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/036.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/037.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/037.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/038.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/038.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/039.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/039.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/040.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/040.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/041.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/041.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/042.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/042.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/043.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/043.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/044.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/044.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/045.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/045.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/046.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/046.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/047.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/047.jpg",
+     "w": 1000,
+     "h": 665
+    },
+    {
+     "full": "photos/galopprennen-dortmund/048.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/048.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/049.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/049.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/050.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/050.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/051.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/051.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/052.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/052.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/053.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/053.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/054.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/054.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/055.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/055.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/056.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/056.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/057.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/057.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/058.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/058.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/059.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/059.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/060.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/060.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/061.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/061.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/062.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/062.jpg",
+     "w": 666,
+     "h": 1000
+    },
+    {
+     "full": "photos/galopprennen-dortmund/063.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/063.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/064.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/064.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/065.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/065.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/066.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/066.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/067.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/067.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/068.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/068.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/069.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/069.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/070.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/070.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/071.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/071.jpg",
+     "w": 1000,
+     "h": 666
+    },
+    {
+     "full": "photos/galopprennen-dortmund/072.jpg",
+     "thumb": "photos/galopprennen-dortmund/thumb/072.jpg",
+     "w": 1000,
+     "h": 666
+    }
+   ]
+  },
+  {
    "id": "adventslauf-rietberg",
    "title": {
     "de": "Adventslauf · Rietberg",
