@@ -2156,6 +2156,30 @@
  "now": [
   {
    "type": "video",
+   "src": "now/herford-2026-z9.mp4",
+   "poster": "now/herford-2026-z9.jpg",
+   "date": "2026-12-30",
+   "text": {
+    "de": "Eishockey in Herford: Ice Dragons gegen Hannover Scorpions.",
+    "en": "Ice hockey in Herford: Ice Dragons vs. Hannover Scorpions.",
+    "ru": "Хоккей в Херфорде: Ice Dragons против Hannover Scorpions.",
+    "uk": "Хокей у Герфорді: Ice Dragons проти Hannover Scorpions."
+   }
+  },
+  {
+   "type": "video",
+   "src": "now/herford-2026-kamera.mp4",
+   "poster": "now/herford-2026-kamera.jpg",
+   "date": "2026-12-30",
+   "text": {
+    "de": "Kamera hoch: Fotos vom Spiel in Herford.",
+    "en": "Camera up: photos from the game in Herford.",
+    "ru": "Камера вверх: фото с матча в Херфорде.",
+    "uk": "Камера вгору: фото з матчу в Герфорді."
+   }
+  },
+  {
+   "type": "video",
    "src": "now/kassel-huskies-2026-v2.mp4",
    "poster": "now/kassel-huskies-2026-video.jpg",
    "date": "2026-12-28",
